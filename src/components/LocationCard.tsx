@@ -10,8 +10,8 @@ export default function LocationCard({ location }: Props) {
       <h2 className="text-lg font-bold">{location.name}</h2>
       <p>Edificio: {location.building}</p>
       <p>Piso: {location.floor}</p>
-      <p>Reportes abiertos: {location.openReports}</p>
-      <p>{location.acceptsReports ? 'Acepta reportes' : 'Cerrado: no admite reportes'}</p>
+      <p>Descripcion: {location.description}</p>
+      <p>Estado de atencion: {location.status}</p>
     </div>
   )
 }
