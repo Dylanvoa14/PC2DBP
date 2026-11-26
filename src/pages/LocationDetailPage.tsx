@@ -51,7 +51,7 @@ export default function LocationDetailPage() {
     setFormError('')
     if (!validate()) return
     try {
-      await api.post(`/locations/${id}/reports`, { category, description: description.trim() })
+      await api.post(`/locations/${id}/tickets`, { category, description: description.trim() })
       setMessage('Reporte enviado.')
       setDescription('')
       await loadLocation() // volver a consultar el detalle
