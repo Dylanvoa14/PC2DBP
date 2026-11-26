@@ -12,8 +12,8 @@ export interface Location {
   name: string
   building: string
   floor: number
-  openReports: number
-  acceptsReports: boolean
+  description: string
+  status: string
   reports?: Report[] // solo viene en el detalle
 }
 
